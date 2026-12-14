@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 466.14 276.71">
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 466.1 276.7">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
   <defs>
     <style>
-      .cls-1 {
-        fill: #231f20;
+      .st0 {
         stroke: #231f20;
         stroke-miterlimit: 10;
       }
     </style>
   </defs>
-  <polygon class="cls-1" points="465.64 81.77 210.24 81.77 210.24 .93 .91 138.35 210.24 275.78 210.24 194.94 465.64 194.94 465.64 81.77"/>
+  <polygon class="st0" points="465.6 81.8 210.2 81.8 210.2 .9 .9 138.4 210.2 275.8 210.2 194.9 465.6 194.9 465.6 81.8"/>
 </svg>

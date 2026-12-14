@@ -32,8 +32,41 @@ footer {
 }
 
 @keyframes marquee {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
+    from { transform: translateX(-50%); }
+    to { transform: translateX(0%); }
+}
+
+.marqueetext1 {
+    width: 100%;
+    overflow: clip;
+    white-space: nowrap;
+}
+
+.marqueetext1 div {
+    display: flex;
+    width: max-content;
+    animation: marqueetext1 10s linear infinite;
+    -webkit-animation: marqueetext1 10s linear infinite;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+}
+
+.marqueetext1 div {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.marqueetext1 span {
+    flex-shrink: 0;
+}
+
+@keyframes marqueetext1 {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
 }
 
 .space {

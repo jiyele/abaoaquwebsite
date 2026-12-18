@@ -212,6 +212,10 @@ footer {
     50%, 100% { opacity: 0; }
 }
 
+.linkssymbols {
+  position: relative;
+}
+
 .tracklistbox {
   position: relative;
   margin-top: -7vw;
@@ -417,6 +421,17 @@ footer {
   margin-right: 0.7em;
   font-size: 3em;
 }
+
+.biotext3 {
+  font-weight: 400;
+  position: relative;
+  text-align: justify;
+  margin-left: 25%;
+  margin-right: 25%;
+  margin-top: 4vw;
+  font-size: 2vw;
+}
+
 
 .hl {
   width: 10em;
